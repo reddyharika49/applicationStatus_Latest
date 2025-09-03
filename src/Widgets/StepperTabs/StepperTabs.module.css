@@ -1,0 +1,62 @@
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #E6E4F0;
+  border-radius: 8px;
+}
+
+.stepper_step_tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 60px;
+  font-size: 14px;
+  color: #000;
+  background: #F9F8F8;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.stepper_step_tab:not(:last-child) {
+  border-right: 1px solid #ffff;
+}
+
+.stepper_step_number {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #3425FF;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.stepper_step_label {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.active {
+  background: #3425FF;
+  color: #fff;
+}
+
+.active .stepper_step_number {
+  background: #fff;
+  color: #3425FF;
+}
+
+.completed {
+  background: #08007C;
+  color: #fff;
+}
+
+.completed .stepper_step_number {
+  background: #fff;
+  color: #08007C;
+}
